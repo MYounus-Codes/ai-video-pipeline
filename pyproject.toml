@@ -1,0 +1,15 @@
+[project]
+name = "ai-video-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "edge-tts>=7.2.8",
+    "groq>=1.2.0",
+    "moviepy==1.0.3",
+    "pillow>=12.2.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.0",
+    "rich>=15.0.0",
+]
